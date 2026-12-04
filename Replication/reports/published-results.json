@@ -1,0 +1,190 @@
+{
+  "source": "https://www.isca-archive.org/interspeech_2023/do23b_interspeech.pdf",
+  "tables": "1, 2, 3",
+  "conditions": {
+    "gopt": {
+      "phone_mse": {
+        "mean": 0.086,
+        "std": 0.001
+      },
+      "phone_pcc": {
+        "mean": 0.609,
+        "std": 0.003
+      },
+      "word_accuracy_pcc": {
+        "mean": 0.526,
+        "std": 0.004
+      },
+      "word_stress_pcc": {
+        "mean": 0.272,
+        "std": 0.048
+      },
+      "word_total_pcc": {
+        "mean": 0.543,
+        "std": 0.005
+      },
+      "utterance_accuracy_pcc": {
+        "mean": 0.717,
+        "std": 0.006
+      },
+      "utterance_completeness_pcc": {
+        "mean": 0.134,
+        "std": 0.197
+      },
+      "utterance_fluency_pcc": {
+        "mean": 0.755,
+        "std": 0.006
+      },
+      "utterance_prosody_pcc": {
+        "mean": 0.756,
+        "std": 0.003
+      },
+      "utterance_total_pcc": {
+        "mean": 0.739,
+        "std": 0.004
+      }
+    },
+    "sb_num": {
+      "phone_mse": {
+        "mean": 0.086,
+        "std": 0.001
+      },
+      "phone_pcc": {
+        "mean": 0.605,
+        "std": 0.006
+      },
+      "word_accuracy_pcc": {
+        "mean": 0.531,
+        "std": 0.005
+      },
+      "word_stress_pcc": {
+        "mean": 0.386,
+        "std": 0.015
+      },
+      "word_total_pcc": {
+        "mean": 0.547,
+        "std": 0.005
+      },
+      "utterance_accuracy_pcc": {
+        "mean": 0.722,
+        "std": 0.004
+      },
+      "utterance_completeness_pcc": {
+        "mean": 0.427,
+        "std": 0.101
+      },
+      "utterance_fluency_pcc": {
+        "mean": 0.75,
+        "std": 0.013
+      },
+      "utterance_prosody_pcc": {
+        "mean": 0.752,
+        "std": 0.007
+      },
+      "utterance_total_pcc": {
+        "mean": 0.747,
+        "std": 0.002
+      }
+    },
+    "sb_rank": {
+      "phone_mse": {
+        "mean": 0.086,
+        "std": 0.001
+      },
+      "phone_pcc": {
+        "mean": 0.605,
+        "std": 0.003
+      },
+      "word_accuracy_pcc": {
+        "mean": 0.529,
+        "std": 0.004
+      },
+      "word_stress_pcc": {
+        "mean": 0.341,
+        "std": 0.036
+      },
+      "word_total_pcc": {
+        "mean": 0.544,
+        "std": 0.002
+      },
+      "utterance_accuracy_pcc": {
+        "mean": 0.717,
+        "std": 0.007
+      },
+      "utterance_completeness_pcc": {
+        "mean": 0.335,
+        "std": 0.235
+      },
+      "utterance_fluency_pcc": {
+        "mean": 0.75,
+        "std": 0.005
+      },
+      "utterance_prosody_pcc": {
+        "mean": 0.745,
+        "std": 0.015
+      },
+      "utterance_total_pcc": {
+        "mean": 0.743,
+        "std": 0.007
+      }
+    },
+    "ground_truth_beta_0.9": {
+      "phone_mse": {
+        "mean": 0.085,
+        "std": 0
+      },
+      "phone_pcc": {
+        "mean": 0.611,
+        "std": 0.002
+      },
+      "word_accuracy_pcc": {
+        "mean": 0.534,
+        "std": 0.006
+      },
+      "word_stress_pcc": {
+        "mean": 0.293,
+        "std": 0.031
+      },
+      "word_total_pcc": {
+        "mean": 0.549,
+        "std": 0.004
+      },
+      "utterance_accuracy_pcc": {
+        "mean": 0.717,
+        "std": 0.006
+      },
+      "utterance_completeness_pcc": {
+        "mean": 0.218,
+        "std": 0.097
+      },
+      "utterance_fluency_pcc": {
+        "mean": 0.76,
+        "std": 0.007
+      },
+      "utterance_prosody_pcc": {
+        "mean": 0.758,
+        "std": 0.011
+      },
+      "utterance_total_pcc": {
+        "mean": 0.745,
+        "std": 0.006
+      }
+    }
+  },
+  "table3": {
+    "beta": [
+      0.5,
+      0.8,
+      0.9,
+      0.99,
+      0.999
+    ],
+    "mean_phone_weight": [
+      0.542,
+      0.267,
+      0.175,
+      0.095,
+      0.088
+    ]
+  }
+}

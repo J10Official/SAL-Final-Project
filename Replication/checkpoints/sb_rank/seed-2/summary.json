@@ -1,0 +1,24 @@
+{
+  "variant": "sb_rank",
+  "seed": 2,
+  "epochs": 100,
+  "parameters": 26577,
+  "updates": 10000,
+  "total_epoch_seconds": 423.316501400026,
+  "mean_epoch_seconds": 4.23316501400026,
+  "steady_epoch_seconds": 4.232342515151355,
+  "peak_cuda_allocated_mib": 307.6572265625,
+  "peak_cuda_reserved_mib": 498.0,
+  "final_test_metrics": {
+    "phone_mse": 0.0865148976445198,
+    "phone_pcc": 0.6040771141171879,
+    "utterance_accuracy_pcc": 0.7228702304835938,
+    "utterance_completeness_pcc": 0.2709996245330494,
+    "utterance_fluency_pcc": 0.751909482935589,
+    "utterance_prosody_pcc": 0.7540040152194429,
+    "utterance_total_pcc": 0.7334054848345865,
+    "word_accuracy_pcc": 0.534597509522417,
+    "word_stress_pcc": 0.26279507945335867,
+    "word_total_pcc": 0.5530742616887198
+  }
+}

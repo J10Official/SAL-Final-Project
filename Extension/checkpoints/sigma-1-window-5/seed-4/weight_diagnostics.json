@@ -1,0 +1,69 @@
+{
+  "phone": {
+    "original_sum_per_aspect": 47076.0,
+    "smoothed_sum_per_aspect": 47076.0,
+    "effective_sum_per_aspect": 47076.0,
+    "entries_raised_to_one": 0,
+    "minimum_weight": 0.10000000149011612,
+    "maximum_weight": 0.10000000149011612,
+    "mean_weight_per_aspect": 0.10000000149011612
+  },
+  "utterance": {
+    "original_sum_per_aspect": [
+      2500.0,
+      2496.0,
+      2500.0,
+      2500.0,
+      2500.0
+    ],
+    "smoothed_sum_per_aspect": [
+      2500.0,
+      2496.0,
+      2500.0,
+      2500.0,
+      2500.0
+    ],
+    "effective_sum_per_aspect": [
+      2501.0,
+      2501.89111328125,
+      2500.0,
+      2500.0,
+      2500.56396484375
+    ],
+    "entries_raised_to_one": 9,
+    "minimum_weight": 0.10000000149011612,
+    "maximum_weight": 0.9999998211860657,
+    "mean_weight_per_aspect": [
+      0.19243882596492767,
+      0.7376298308372498,
+      0.15606603026390076,
+      0.15902595221996307,
+      0.18798503279685974
+    ]
+  },
+  "word": {
+    "original_sum_per_aspect": [
+      47076.0,
+      47076.0,
+      47076.0
+    ],
+    "smoothed_sum_per_aspect": [
+      47076.0,
+      47076.0,
+      47076.0
+    ],
+    "effective_sum_per_aspect": [
+      47076.0,
+      47079.0,
+      47076.0
+    ],
+    "entries_raised_to_one": 3,
+    "minimum_weight": 0.10000000149011612,
+    "maximum_weight": 0.9999998211860657,
+    "mean_weight_per_aspect": [
+      0.10206399112939835,
+      0.3457075357437134,
+      0.1333453506231308
+    ]
+  }
+}

@@ -1,0 +1,90 @@
+{
+  "passed": true,
+  "checks": [
+    {
+      "condition": "unsmoothed",
+      "epochs": 100,
+      "updates": 8000,
+      "validation_recordings": 500,
+      "reference_metric_max_difference": 0.0,
+      "prediction_sha256": "0c4aa070e008b658e28dbabf5de009c4de85000e0cb1ec1d4bcde405216384f1"
+    },
+    {
+      "condition": "sigma-0.25",
+      "epochs": 100,
+      "updates": 8000,
+      "validation_recordings": 500,
+      "reference_metric_max_difference": 0.0,
+      "prediction_sha256": "235fa27123499fc7357c2ca88fb78f6819b059a047f7844a75ef00d6ae90ff2a"
+    },
+    {
+      "condition": "sigma-0.5",
+      "epochs": 100,
+      "updates": 8000,
+      "validation_recordings": 500,
+      "reference_metric_max_difference": 0.0,
+      "prediction_sha256": "5f0db3aa66f5632eccc43f7c293fadd641066bef23488bf85aea4133d9822bee"
+    },
+    {
+      "condition": "sigma-0.75",
+      "epochs": 100,
+      "updates": 8000,
+      "validation_recordings": 500,
+      "reference_metric_max_difference": 0.0,
+      "prediction_sha256": "3b17d70580dcd52bbf0c2f06afbd1739aa81bf413cab092a71f439a9c0e628be"
+    },
+    {
+      "condition": "sigma-1",
+      "epochs": 100,
+      "updates": 8000,
+      "validation_recordings": 500,
+      "reference_metric_max_difference": 0.0,
+      "prediction_sha256": "d0e3e6e9ad97317c194b6d34e4f9187111c7cf5fd599856b6deb59d15b840c4f"
+    },
+    {
+      "condition": "sigma-2",
+      "epochs": 100,
+      "updates": 8000,
+      "validation_recordings": 500,
+      "reference_metric_max_difference": 0.0,
+      "prediction_sha256": "1a2b78726ca4e26aae7a41cf87bde8c6df4e983e6b9fdb47aa0ccce1b28c4ecc"
+    },
+    {
+      "condition": "sigma-1.25",
+      "epochs": 100,
+      "updates": 8000,
+      "validation_recordings": 500,
+      "reference_metric_max_difference": 0.0,
+      "prediction_sha256": "136da75cd471e5b6c6009e563b08310772957a917c44f299367dd09c6c3c35e1"
+    },
+    {
+      "condition": "sigma-1.5",
+      "epochs": 100,
+      "updates": 8000,
+      "validation_recordings": 500,
+      "reference_metric_max_difference": 0.0,
+      "prediction_sha256": "316ddc17d7cdae0e6c1e65e4f569c399e4a5e35d6b203a76926b31ddc2368b66"
+    },
+    {
+      "condition": "sigma-1.75",
+      "epochs": 100,
+      "updates": 8000,
+      "validation_recordings": 500,
+      "reference_metric_max_difference": 0.0,
+      "prediction_sha256": "652a09b698a8b87a6b822ac96ec42bcfaa16bb33443118e45967ce8481178c50"
+    }
+  ],
+  "source_sha256": {
+    "Extension/code/smoothing.py": "5ed01fce7327fb4b2441c6208e0cef4be95c23393d5228c387e3fea9211a95a9",
+    "Extension/code/train_smoothing.py": "f45a271617bfd14af2b6ef47ab064976dcf783d8ee5353191e866d5894963a17",
+    "Replication/code/data.py": "5b5f3581f8a35a34eb44b6c5fa25b864004ade79445a1ac6ef5ccfc5b640bbdd",
+    "Replication/code/model.py": "f1d4ea03ca69b0915e66fb49ffa983f32b33dc8c69d4e8fc4bd136c1ecdc04bd",
+    "Replication/code/train.py": "a793f6819a3a8e5bab9d1862df94b4a589b6931c9828e8b495769baedf037889",
+    "Replication/code/evaluate.py": "888241cfc5ba1ef096e1a164edf843b040d0adeb8b48678626d3f8f3aa5d5243"
+  },
+  "validation_labels": {
+    "words": 3263,
+    "nonperfect_stress_words": 49,
+    "nonperfect_completeness_recordings": 2
+  }
+}

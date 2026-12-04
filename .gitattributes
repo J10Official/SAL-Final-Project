@@ -1,0 +1,4 @@
+# Preserve the recorded bytes and checksums of scientific artifacts on every OS.
+* -text
+*.pt binary
+*.png binary

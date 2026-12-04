@@ -1,0 +1,38 @@
+{
+  "passed": true,
+  "checks": [
+    {
+      "sigma": 1.0,
+      "window_size": 3,
+      "epochs": 100,
+      "updates": 8000,
+      "reference_metric_max_difference": 0.0,
+      "prediction_sha256": "d8ef273b5110c8bd7479960480c75ecd6d03e64222d9f53eeaf965e11ec6162f"
+    },
+    {
+      "sigma": 1.5,
+      "window_size": 3,
+      "epochs": 100,
+      "updates": 8000,
+      "reference_metric_max_difference": 0.0,
+      "prediction_sha256": "f2809e7b377df19f27dcb295071e3d2168de8ce4a29e4d0983b805ed0ac9efeb"
+    },
+    {
+      "sigma": 1.0,
+      "window_size": 5,
+      "epochs": 100,
+      "updates": 8000,
+      "reference_metric_max_difference": 0.0,
+      "prediction_sha256": "a1e1cb2c2d2c990a2b985392c973d9bf9ca7dd1394d9e8ea35f91583afdaac8c"
+    },
+    {
+      "sigma": 1.5,
+      "window_size": 5,
+      "epochs": 100,
+      "updates": 8000,
+      "reference_metric_max_difference": 0.0,
+      "prediction_sha256": "a0fed8af3060a2fdf2d28128dfbd920fd29496b0eef310696369b3d43fd7adf6"
+    }
+  ],
+  "all_40_metrics_checked_against_reference": true
+}

@@ -1,0 +1,591 @@
+{
+  "selection": "final.pt is epoch 100; baseline best_phone_mse.pt is the minimum test-phone-MSE checkpoint, not the reported final model",
+  "files": [
+    {
+      "file": "Replication/checkpoints/gopt/seed-0/final.pt",
+      "source": "Replication/runs/full/gopt/seed-0/final.pt",
+      "sha256": "0625a5236d9f2765c42dc8f8be328a6447da8acd2811417b685ba3558419b64c",
+      "bytes": 130499
+    },
+    {
+      "file": "Replication/checkpoints/gopt/seed-0/best_phone_mse.pt",
+      "source": "Replication/runs/full/gopt/seed-0/best_phone_mse.pt",
+      "sha256": "8bddc871ee68c8f9880e7fef284b35de88c220e162b006204875e02971554312",
+      "bytes": 132398
+    },
+    {
+      "file": "Replication/checkpoints/gopt/seed-0/settings.json",
+      "source": "Replication/runs/full/gopt/seed-0/settings.json",
+      "sha256": "6b136c395553e5346e38f0f5f53c5fd38c74161a19a2e171f416544529747101",
+      "bytes": 874,
+      "sanitized": true
+    },
+    {
+      "file": "Replication/checkpoints/gopt/seed-0/summary.json",
+      "source": "Replication/runs/full/gopt/seed-0/summary.json",
+      "sha256": "55c5e5273dd23faec4ef9265c72b1225ab1fcf3c8fdd8205ab2cdb6d8bba553d",
+      "bytes": 819
+    },
+    {
+      "file": "Replication/checkpoints/gopt/seed-0/epochs.csv",
+      "source": "Replication/runs/full/gopt/seed-0/epochs.csv",
+      "sha256": "0abff598f5a6ca1e83eab44e14064fb0e6b54b973ddc61bbe15c03af6290fba5",
+      "bytes": 46553
+    },
+    {
+      "file": "Replication/checkpoints/gopt/seed-0/score_counts.json",
+      "source": "Replication/runs/full/gopt/seed-0/score_counts.json",
+      "sha256": "98b5aae831e8eb21954329e033395d95e23dbffd057c1582d2058d3c0758dc6c",
+      "bytes": 1674
+    },
+    {
+      "file": "Replication/checkpoints/gopt/seed-1/final.pt",
+      "source": "Replication/runs/full/gopt/seed-1/final.pt",
+      "sha256": "cda8bdc0b0971a4eb0b4ba7e1e255b3ce9e84bf7c99eb849015e4c772259323b",
+      "bytes": 130499
+    },
+    {
+      "file": "Replication/checkpoints/gopt/seed-1/best_phone_mse.pt",
+      "source": "Replication/runs/full/gopt/seed-1/best_phone_mse.pt",
+      "sha256": "792d2f4d99e2d361f6a7f086ad6a3d65cbb71093b584672805b1d284c2c6f253",
+      "bytes": 132398
+    },
+    {
+      "file": "Replication/checkpoints/gopt/seed-1/settings.json",
+      "source": "Replication/runs/full/gopt/seed-1/settings.json",
+      "sha256": "e2219442fc1be76bcbe74b7ea8f524abd1192586b3b09a17f67cbfc6f3e1d96e",
+      "bytes": 874,
+      "sanitized": true
+    },
+    {
+      "file": "Replication/checkpoints/gopt/seed-1/summary.json",
+      "source": "Replication/runs/full/gopt/seed-1/summary.json",
+      "sha256": "3c31d0cd3cfcf0799e2edaa94503a1d41f2ce7300205425252c1409418de5f27",
+      "bytes": 819
+    },
+    {
+      "file": "Replication/checkpoints/gopt/seed-1/epochs.csv",
+      "source": "Replication/runs/full/gopt/seed-1/epochs.csv",
+      "sha256": "18973e46da0306ff3b222f14da41a0771009d281a9cab0a198137a77b759289f",
+      "bytes": 46765
+    },
+    {
+      "file": "Replication/checkpoints/gopt/seed-1/score_counts.json",
+      "source": "Replication/runs/full/gopt/seed-1/score_counts.json",
+      "sha256": "98b5aae831e8eb21954329e033395d95e23dbffd057c1582d2058d3c0758dc6c",
+      "bytes": 1674
+    },
+    {
+      "file": "Replication/checkpoints/gopt/seed-2/final.pt",
+      "source": "Replication/runs/full/gopt/seed-2/final.pt",
+      "sha256": "5de11976af0b92227aa82a76afc34d1b9848223452a1ef527bf4e8d5a01f2651",
+      "bytes": 130499
+    },
+    {
+      "file": "Replication/checkpoints/gopt/seed-2/best_phone_mse.pt",
+      "source": "Replication/runs/full/gopt/seed-2/best_phone_mse.pt",
+      "sha256": "cac7f563ad8064fd311c797c09c382eff4bc1206def488d1ba798b8c91be6da4",
+      "bytes": 132398
+    },
+    {
+      "file": "Replication/checkpoints/gopt/seed-2/settings.json",
+      "source": "Replication/runs/full/gopt/seed-2/settings.json",
+      "sha256": "b1f66a52e5a28cbc884b5e38bed60afbeff7e88fc230b851c9dc856e3021a5d9",
+      "bytes": 874,
+      "sanitized": true
+    },
+    {
+      "file": "Replication/checkpoints/gopt/seed-2/summary.json",
+      "source": "Replication/runs/full/gopt/seed-2/summary.json",
+      "sha256": "00c88f28b238084f99c6c41fd3dd1065f3ec1a9b7369ac4f7dd960349456f473",
+      "bytes": 821
+    },
+    {
+      "file": "Replication/checkpoints/gopt/seed-2/epochs.csv",
+      "source": "Replication/runs/full/gopt/seed-2/epochs.csv",
+      "sha256": "70bda4149a576d6c268e453839c594e03890cc72cdfd58620ccf3018ad7e96d1",
+      "bytes": 46659
+    },
+    {
+      "file": "Replication/checkpoints/gopt/seed-2/score_counts.json",
+      "source": "Replication/runs/full/gopt/seed-2/score_counts.json",
+      "sha256": "98b5aae831e8eb21954329e033395d95e23dbffd057c1582d2058d3c0758dc6c",
+      "bytes": 1674
+    },
+    {
+      "file": "Replication/checkpoints/gopt/seed-3/final.pt",
+      "source": "Replication/runs/full/gopt/seed-3/final.pt",
+      "sha256": "176afa26292b17bbe05dc8e5effb90439ca6c99e4cd92c0ad860b33374f306c3",
+      "bytes": 130499
+    },
+    {
+      "file": "Replication/checkpoints/gopt/seed-3/best_phone_mse.pt",
+      "source": "Replication/runs/full/gopt/seed-3/best_phone_mse.pt",
+      "sha256": "c04c97626f0f61aad7c524ea9f79df3f58e16369ba3f75ac5956f88bf059641c",
+      "bytes": 132398
+    },
+    {
+      "file": "Replication/checkpoints/gopt/seed-3/settings.json",
+      "source": "Replication/runs/full/gopt/seed-3/settings.json",
+      "sha256": "e4206e510438e9adaf30be22498417abb9c8cb6e801f00d48c2fc144bed376ef",
+      "bytes": 874,
+      "sanitized": true
+    },
+    {
+      "file": "Replication/checkpoints/gopt/seed-3/summary.json",
+      "source": "Replication/runs/full/gopt/seed-3/summary.json",
+      "sha256": "7114a09f7cfc8a385fb7b8fb9340838fd80bc0defcbd698c696fb2b8de8d0952",
+      "bytes": 820
+    },
+    {
+      "file": "Replication/checkpoints/gopt/seed-3/epochs.csv",
+      "source": "Replication/runs/full/gopt/seed-3/epochs.csv",
+      "sha256": "2ce2427b9858f399f35c2032f93f6a55051bf0a5a7f3767e5fe8b86d7dcb6930",
+      "bytes": 46539
+    },
+    {
+      "file": "Replication/checkpoints/gopt/seed-3/score_counts.json",
+      "source": "Replication/runs/full/gopt/seed-3/score_counts.json",
+      "sha256": "98b5aae831e8eb21954329e033395d95e23dbffd057c1582d2058d3c0758dc6c",
+      "bytes": 1674
+    },
+    {
+      "file": "Replication/checkpoints/gopt/seed-4/final.pt",
+      "source": "Replication/runs/full/gopt/seed-4/final.pt",
+      "sha256": "750d9fee19f3e752e0b2b4000dbc2588cc96b3766e39deddbfd52550d5100b34",
+      "bytes": 130499
+    },
+    {
+      "file": "Replication/checkpoints/gopt/seed-4/best_phone_mse.pt",
+      "source": "Replication/runs/full/gopt/seed-4/best_phone_mse.pt",
+      "sha256": "4d503f92c6dc2372a1354e23d9b3683c0818771b96833d643624e9b446d311f8",
+      "bytes": 132398
+    },
+    {
+      "file": "Replication/checkpoints/gopt/seed-4/settings.json",
+      "source": "Replication/runs/full/gopt/seed-4/settings.json",
+      "sha256": "78307cd10db73d10ddd517b7bcbc2100f2dce312f79fe0b4f5314ca9be98bda3",
+      "bytes": 874,
+      "sanitized": true
+    },
+    {
+      "file": "Replication/checkpoints/gopt/seed-4/summary.json",
+      "source": "Replication/runs/full/gopt/seed-4/summary.json",
+      "sha256": "7f85371ef4b46d6ffb9546803c334b71d58dbbf35404f58d18564b295c8a44ed",
+      "bytes": 817
+    },
+    {
+      "file": "Replication/checkpoints/gopt/seed-4/epochs.csv",
+      "source": "Replication/runs/full/gopt/seed-4/epochs.csv",
+      "sha256": "23b64ee541b9575df75e552441ad8e7d7d075a3548263e59f4aa37ab7f12a239",
+      "bytes": 46524
+    },
+    {
+      "file": "Replication/checkpoints/gopt/seed-4/score_counts.json",
+      "source": "Replication/runs/full/gopt/seed-4/score_counts.json",
+      "sha256": "98b5aae831e8eb21954329e033395d95e23dbffd057c1582d2058d3c0758dc6c",
+      "bytes": 1674
+    },
+    {
+      "file": "Replication/checkpoints/sb_num/seed-0/final.pt",
+      "source": "Replication/runs/full/sb_num/seed-0/final.pt",
+      "sha256": "2cfd475de2e230ad963d4508e442b454b897adc9ba45d1649127a740263443d3",
+      "bytes": 130499
+    },
+    {
+      "file": "Replication/checkpoints/sb_num/seed-0/best_phone_mse.pt",
+      "source": "Replication/runs/full/sb_num/seed-0/best_phone_mse.pt",
+      "sha256": "31e7b1b171ea382c87fac505fbe8a90c67b500b0315e6ef5337f8de162d9602d",
+      "bytes": 132398
+    },
+    {
+      "file": "Replication/checkpoints/sb_num/seed-0/settings.json",
+      "source": "Replication/runs/full/sb_num/seed-0/settings.json",
+      "sha256": "fd54488b2b751a887fb5fd837ef50982e91e3bc56879418394cd63d6a8c5c536",
+      "bytes": 876,
+      "sanitized": true
+    },
+    {
+      "file": "Replication/checkpoints/sb_num/seed-0/summary.json",
+      "source": "Replication/runs/full/sb_num/seed-0/summary.json",
+      "sha256": "690207c477e8b3572b2502a237837a4d6e68846f4e4188cd15aa86b9958ffbea",
+      "bytes": 818
+    },
+    {
+      "file": "Replication/checkpoints/sb_num/seed-0/epochs.csv",
+      "source": "Replication/runs/full/sb_num/seed-0/epochs.csv",
+      "sha256": "e8223b7885d6e604089dbc377fb5f63b9516f0cf9b72bb35479f3c5416c5c6a9",
+      "bytes": 46616
+    },
+    {
+      "file": "Replication/checkpoints/sb_num/seed-0/score_counts.json",
+      "source": "Replication/runs/full/sb_num/seed-0/score_counts.json",
+      "sha256": "98b5aae831e8eb21954329e033395d95e23dbffd057c1582d2058d3c0758dc6c",
+      "bytes": 1674
+    },
+    {
+      "file": "Replication/checkpoints/sb_num/seed-1/final.pt",
+      "source": "Replication/runs/full/sb_num/seed-1/final.pt",
+      "sha256": "e233434e083cb001c0ce7449aea4645267daf00950113f728272f704f6b55659",
+      "bytes": 130499
+    },
+    {
+      "file": "Replication/checkpoints/sb_num/seed-1/best_phone_mse.pt",
+      "source": "Replication/runs/full/sb_num/seed-1/best_phone_mse.pt",
+      "sha256": "8231c37113280f24e1f5d11471b46dfc7353ff3eaba308180391fb604a1b7efb",
+      "bytes": 132398
+    },
+    {
+      "file": "Replication/checkpoints/sb_num/seed-1/settings.json",
+      "source": "Replication/runs/full/sb_num/seed-1/settings.json",
+      "sha256": "11b9524674bf6f36eb655eba98eb30593b168f4780cf5775bcff02bb058cef33",
+      "bytes": 876,
+      "sanitized": true
+    },
+    {
+      "file": "Replication/checkpoints/sb_num/seed-1/summary.json",
+      "source": "Replication/runs/full/sb_num/seed-1/summary.json",
+      "sha256": "399330c51e335c8a05ab953821fc74ae2b4d4437174a093b46826786f816cc38",
+      "bytes": 820
+    },
+    {
+      "file": "Replication/checkpoints/sb_num/seed-1/epochs.csv",
+      "source": "Replication/runs/full/sb_num/seed-1/epochs.csv",
+      "sha256": "851b1d3c88a74261ff56ca2d9f43de873dfec32ce08482fd11aa8d839170a490",
+      "bytes": 46612
+    },
+    {
+      "file": "Replication/checkpoints/sb_num/seed-1/score_counts.json",
+      "source": "Replication/runs/full/sb_num/seed-1/score_counts.json",
+      "sha256": "98b5aae831e8eb21954329e033395d95e23dbffd057c1582d2058d3c0758dc6c",
+      "bytes": 1674
+    },
+    {
+      "file": "Replication/checkpoints/sb_num/seed-2/final.pt",
+      "source": "Replication/runs/full/sb_num/seed-2/final.pt",
+      "sha256": "13f2920ec43ed72d21aa1c0c3a0b26560fd6de538beda03ce2883a01eec4baeb",
+      "bytes": 130499
+    },
+    {
+      "file": "Replication/checkpoints/sb_num/seed-2/best_phone_mse.pt",
+      "source": "Replication/runs/full/sb_num/seed-2/best_phone_mse.pt",
+      "sha256": "f96819b7b1343c89f123efc0af3690bd796c1cd7a01104a5c55629a40f518c18",
+      "bytes": 132398
+    },
+    {
+      "file": "Replication/checkpoints/sb_num/seed-2/settings.json",
+      "source": "Replication/runs/full/sb_num/seed-2/settings.json",
+      "sha256": "3405339954bee83fc465d3279b37c0731a1647cfd52337b44cd3162700ff5a04",
+      "bytes": 876,
+      "sanitized": true
+    },
+    {
+      "file": "Replication/checkpoints/sb_num/seed-2/summary.json",
+      "source": "Replication/runs/full/sb_num/seed-2/summary.json",
+      "sha256": "4934af34b8878447de35b1c5babd1c9b46dfd41cdc5e372b53ecc068b1baecc6",
+      "bytes": 824
+    },
+    {
+      "file": "Replication/checkpoints/sb_num/seed-2/epochs.csv",
+      "source": "Replication/runs/full/sb_num/seed-2/epochs.csv",
+      "sha256": "f8654696ec51d81f618818ad21f2ca6c9ec3d582c19f94111d584fb184476c7e",
+      "bytes": 46691
+    },
+    {
+      "file": "Replication/checkpoints/sb_num/seed-2/score_counts.json",
+      "source": "Replication/runs/full/sb_num/seed-2/score_counts.json",
+      "sha256": "98b5aae831e8eb21954329e033395d95e23dbffd057c1582d2058d3c0758dc6c",
+      "bytes": 1674
+    },
+    {
+      "file": "Replication/checkpoints/sb_num/seed-3/final.pt",
+      "source": "Replication/runs/full/sb_num/seed-3/final.pt",
+      "sha256": "582b5d035ffa23ddd6e787c67d1b6efbd8df3fdeafd29775db2cfedef0b3e621",
+      "bytes": 130499
+    },
+    {
+      "file": "Replication/checkpoints/sb_num/seed-3/best_phone_mse.pt",
+      "source": "Replication/runs/full/sb_num/seed-3/best_phone_mse.pt",
+      "sha256": "a139abeb289721e831fea9b70bb9dd6797bcd4f589c9233c3b2ecff952441ffe",
+      "bytes": 132398
+    },
+    {
+      "file": "Replication/checkpoints/sb_num/seed-3/settings.json",
+      "source": "Replication/runs/full/sb_num/seed-3/settings.json",
+      "sha256": "07fcbce36cc37fb1e6e004e477826b11673227f10021add80f37e083ccc68bdb",
+      "bytes": 876,
+      "sanitized": true
+    },
+    {
+      "file": "Replication/checkpoints/sb_num/seed-3/summary.json",
+      "source": "Replication/runs/full/sb_num/seed-3/summary.json",
+      "sha256": "73fbc05d1df47ac3727e149168de5f06c2f5fbf4745c7f0681fe2d929e4301ea",
+      "bytes": 823
+    },
+    {
+      "file": "Replication/checkpoints/sb_num/seed-3/epochs.csv",
+      "source": "Replication/runs/full/sb_num/seed-3/epochs.csv",
+      "sha256": "a56e83312b12cca0b1bf30fd74ce22ec120efd53cc302349cf84626ed3756e29",
+      "bytes": 46622
+    },
+    {
+      "file": "Replication/checkpoints/sb_num/seed-3/score_counts.json",
+      "source": "Replication/runs/full/sb_num/seed-3/score_counts.json",
+      "sha256": "98b5aae831e8eb21954329e033395d95e23dbffd057c1582d2058d3c0758dc6c",
+      "bytes": 1674
+    },
+    {
+      "file": "Replication/checkpoints/sb_num/seed-4/final.pt",
+      "source": "Replication/runs/full/sb_num/seed-4/final.pt",
+      "sha256": "1220698af233e05c5e7d40976d2c488ff5cddcd551fbc70f368e73e96ecf0718",
+      "bytes": 130499
+    },
+    {
+      "file": "Replication/checkpoints/sb_num/seed-4/best_phone_mse.pt",
+      "source": "Replication/runs/full/sb_num/seed-4/best_phone_mse.pt",
+      "sha256": "9a8407db0734cd5a3f9e7da17d7574107583845bbd7f556d3d562301a0faefb9",
+      "bytes": 132398
+    },
+    {
+      "file": "Replication/checkpoints/sb_num/seed-4/settings.json",
+      "source": "Replication/runs/full/sb_num/seed-4/settings.json",
+      "sha256": "c3e93dfb251b5b0373e097ec017bafc4417ef024407825748e74832f3d5c4208",
+      "bytes": 876,
+      "sanitized": true
+    },
+    {
+      "file": "Replication/checkpoints/sb_num/seed-4/summary.json",
+      "source": "Replication/runs/full/sb_num/seed-4/summary.json",
+      "sha256": "516477541ad90c9c21221ab5ac3dc4f8053a2e6c14901f03bd60f55bfc306610",
+      "bytes": 820
+    },
+    {
+      "file": "Replication/checkpoints/sb_num/seed-4/epochs.csv",
+      "source": "Replication/runs/full/sb_num/seed-4/epochs.csv",
+      "sha256": "f79efae77bd75839968f045e9b9ead9d8ca9365554f146fd1a1378b4225b324b",
+      "bytes": 46525
+    },
+    {
+      "file": "Replication/checkpoints/sb_num/seed-4/score_counts.json",
+      "source": "Replication/runs/full/sb_num/seed-4/score_counts.json",
+      "sha256": "98b5aae831e8eb21954329e033395d95e23dbffd057c1582d2058d3c0758dc6c",
+      "bytes": 1674
+    },
+    {
+      "file": "Replication/checkpoints/sb_rank/seed-0/final.pt",
+      "source": "Replication/runs/full/sb_rank/seed-0/final.pt",
+      "sha256": "3131884cfc07e3cdccd9cda123ed0068b3236b6a6582f423b9e5f11db8681d34",
+      "bytes": 130499
+    },
+    {
+      "file": "Replication/checkpoints/sb_rank/seed-0/best_phone_mse.pt",
+      "source": "Replication/runs/full/sb_rank/seed-0/best_phone_mse.pt",
+      "sha256": "cca94833833b389406a2a9183bdffe8b6fd573411885c873f879f42c8a78ba5e",
+      "bytes": 132398
+    },
+    {
+      "file": "Replication/checkpoints/sb_rank/seed-0/settings.json",
+      "source": "Replication/runs/full/sb_rank/seed-0/settings.json",
+      "sha256": "ec920850b69115a0404465890e42b89db74417b50c98ccfc004d6feeae64df9e",
+      "bytes": 877,
+      "sanitized": true
+    },
+    {
+      "file": "Replication/checkpoints/sb_rank/seed-0/summary.json",
+      "source": "Replication/runs/full/sb_rank/seed-0/summary.json",
+      "sha256": "8763c25a3688f51eb7fac2ba1f732c8d98c9b673d803e2d72dbb1bb31310b344",
+      "bytes": 820
+    },
+    {
+      "file": "Replication/checkpoints/sb_rank/seed-0/epochs.csv",
+      "source": "Replication/runs/full/sb_rank/seed-0/epochs.csv",
+      "sha256": "d7727bfbdf55a02ac8963be8ee68b5067e7cc6dfd15e5c37e33b2fd08af062f7",
+      "bytes": 46471
+    },
+    {
+      "file": "Replication/checkpoints/sb_rank/seed-0/score_counts.json",
+      "source": "Replication/runs/full/sb_rank/seed-0/score_counts.json",
+      "sha256": "98b5aae831e8eb21954329e033395d95e23dbffd057c1582d2058d3c0758dc6c",
+      "bytes": 1674
+    },
+    {
+      "file": "Replication/checkpoints/sb_rank/seed-0/rank_weights.json",
+      "source": "Replication/runs/full/sb_rank/seed-0/rank_weights.json",
+      "sha256": "2d40fda35ceb48e8ff5164ae64336913c6a431b3d3675f0c937ced72d33f952c",
+      "bytes": 2515
+    },
+    {
+      "file": "Replication/checkpoints/sb_rank/seed-1/final.pt",
+      "source": "Replication/runs/full/sb_rank/seed-1/final.pt",
+      "sha256": "a0c51df452794880f10665a7212f9d9186f5a06406a1f66bbaf74ad606a977cc",
+      "bytes": 130499
+    },
+    {
+      "file": "Replication/checkpoints/sb_rank/seed-1/best_phone_mse.pt",
+      "source": "Replication/runs/full/sb_rank/seed-1/best_phone_mse.pt",
+      "sha256": "d5d67f502c889059ffed633dd84f002760993b7d68d57483dd65d2eaa4421aa9",
+      "bytes": 132398
+    },
+    {
+      "file": "Replication/checkpoints/sb_rank/seed-1/settings.json",
+      "source": "Replication/runs/full/sb_rank/seed-1/settings.json",
+      "sha256": "c6a6d8aa831c70438ab9a7c406dbd9649d2ff77ae9c88096ae336a57aaae24c6",
+      "bytes": 877,
+      "sanitized": true
+    },
+    {
+      "file": "Replication/checkpoints/sb_rank/seed-1/summary.json",
+      "source": "Replication/runs/full/sb_rank/seed-1/summary.json",
+      "sha256": "d49f37a6eab176226fd98b009f6178a84dd88612b303e2c21be9e5a869e55b65",
+      "bytes": 822
+    },
+    {
+      "file": "Replication/checkpoints/sb_rank/seed-1/epochs.csv",
+      "source": "Replication/runs/full/sb_rank/seed-1/epochs.csv",
+      "sha256": "b8bfb5f37909b3b87a408c251de1ea9b692bbc32d082fa293ba70a8fa7fde787",
+      "bytes": 46512
+    },
+    {
+      "file": "Replication/checkpoints/sb_rank/seed-1/score_counts.json",
+      "source": "Replication/runs/full/sb_rank/seed-1/score_counts.json",
+      "sha256": "98b5aae831e8eb21954329e033395d95e23dbffd057c1582d2058d3c0758dc6c",
+      "bytes": 1674
+    },
+    {
+      "file": "Replication/checkpoints/sb_rank/seed-1/rank_weights.json",
+      "source": "Replication/runs/full/sb_rank/seed-1/rank_weights.json",
+      "sha256": "2d40fda35ceb48e8ff5164ae64336913c6a431b3d3675f0c937ced72d33f952c",
+      "bytes": 2515
+    },
+    {
+      "file": "Replication/checkpoints/sb_rank/seed-2/final.pt",
+      "source": "Replication/runs/full/sb_rank/seed-2/final.pt",
+      "sha256": "e6cd1e76576b5b61ca5cd156de3887cd99c60c16cc9157ecfad4b690aec32dfe",
+      "bytes": 130499
+    },
+    {
+      "file": "Replication/checkpoints/sb_rank/seed-2/best_phone_mse.pt",
+      "source": "Replication/runs/full/sb_rank/seed-2/best_phone_mse.pt",
+      "sha256": "c21c8000685b0d4fdeaba9cefcf1d2b70f5721bc6450c4a914146aeeb6c2bd26",
+      "bytes": 132398
+    },
+    {
+      "file": "Replication/checkpoints/sb_rank/seed-2/settings.json",
+      "source": "Replication/runs/full/sb_rank/seed-2/settings.json",
+      "sha256": "051b26a1f289a811978be3eb1dfaa80e20780d03fa6e02c5b8fe60c7860f5fa4",
+      "bytes": 877,
+      "sanitized": true
+    },
+    {
+      "file": "Replication/checkpoints/sb_rank/seed-2/summary.json",
+      "source": "Replication/runs/full/sb_rank/seed-2/summary.json",
+      "sha256": "b523a7357e22b66cbbe1a3db19941bde7e76dbba3c6f9809b8dc950f3d84efaa",
+      "bytes": 816
+    },
+    {
+      "file": "Replication/checkpoints/sb_rank/seed-2/epochs.csv",
+      "source": "Replication/runs/full/sb_rank/seed-2/epochs.csv",
+      "sha256": "bb7066806ed5a1202bd3b1d28e7e6821b698d9c6e06dd3288661661b6f193c26",
+      "bytes": 46436
+    },
+    {
+      "file": "Replication/checkpoints/sb_rank/seed-2/score_counts.json",
+      "source": "Replication/runs/full/sb_rank/seed-2/score_counts.json",
+      "sha256": "98b5aae831e8eb21954329e033395d95e23dbffd057c1582d2058d3c0758dc6c",
+      "bytes": 1674
+    },
+    {
+      "file": "Replication/checkpoints/sb_rank/seed-2/rank_weights.json",
+      "source": "Replication/runs/full/sb_rank/seed-2/rank_weights.json",
+      "sha256": "2d40fda35ceb48e8ff5164ae64336913c6a431b3d3675f0c937ced72d33f952c",
+      "bytes": 2515
+    },
+    {
+      "file": "Replication/checkpoints/sb_rank/seed-3/final.pt",
+      "source": "Replication/runs/full/sb_rank/seed-3/final.pt",
+      "sha256": "177ae646673299dae39e52f9d8c48726af6afe2378621f1b61d09d2ce5272a03",
+      "bytes": 130499
+    },
+    {
+      "file": "Replication/checkpoints/sb_rank/seed-3/best_phone_mse.pt",
+      "source": "Replication/runs/full/sb_rank/seed-3/best_phone_mse.pt",
+      "sha256": "8542a6166e6fc91180cb5feb7f4ef13e7e75f2d8dceec2d7e12f28087c37b903",
+      "bytes": 132398
+    },
+    {
+      "file": "Replication/checkpoints/sb_rank/seed-3/settings.json",
+      "source": "Replication/runs/full/sb_rank/seed-3/settings.json",
+      "sha256": "702f537153e9d84fd13784752a4d077a0b25c05dc2b918cf545bcda6fb0cec62",
+      "bytes": 877,
+      "sanitized": true
+    },
+    {
+      "file": "Replication/checkpoints/sb_rank/seed-3/summary.json",
+      "source": "Replication/runs/full/sb_rank/seed-3/summary.json",
+      "sha256": "7bc96a3d7edd4979a7457b675cb2dff3c7c55a6baebc1c062e240012e03ce240",
+      "bytes": 822
+    },
+    {
+      "file": "Replication/checkpoints/sb_rank/seed-3/epochs.csv",
+      "source": "Replication/runs/full/sb_rank/seed-3/epochs.csv",
+      "sha256": "a261c988af9ad70401802a8a13452b50050665f51e8e090ff96102b4986bb135",
+      "bytes": 46519
+    },
+    {
+      "file": "Replication/checkpoints/sb_rank/seed-3/score_counts.json",
+      "source": "Replication/runs/full/sb_rank/seed-3/score_counts.json",
+      "sha256": "98b5aae831e8eb21954329e033395d95e23dbffd057c1582d2058d3c0758dc6c",
+      "bytes": 1674
+    },
+    {
+      "file": "Replication/checkpoints/sb_rank/seed-3/rank_weights.json",
+      "source": "Replication/runs/full/sb_rank/seed-3/rank_weights.json",
+      "sha256": "2d40fda35ceb48e8ff5164ae64336913c6a431b3d3675f0c937ced72d33f952c",
+      "bytes": 2515
+    },
+    {
+      "file": "Replication/checkpoints/sb_rank/seed-4/final.pt",
+      "source": "Replication/runs/full/sb_rank/seed-4/final.pt",
+      "sha256": "080fa747dcbfeaaec0119c4f9097afd957551953a8b3de1aafda70e3b892b9b5",
+      "bytes": 130499
+    },
+    {
+      "file": "Replication/checkpoints/sb_rank/seed-4/best_phone_mse.pt",
+      "source": "Replication/runs/full/sb_rank/seed-4/best_phone_mse.pt",
+      "sha256": "6d71011d52503cd4b53123f487085a4e5b286e4bafa592754065a39f06375f5a",
+      "bytes": 132398
+    },
+    {
+      "file": "Replication/checkpoints/sb_rank/seed-4/settings.json",
+      "source": "Replication/runs/full/sb_rank/seed-4/settings.json",
+      "sha256": "47b7e780fabd84b8f511b30321a603e0d1f00bdf616b4b57c52cddd78a1929e3",
+      "bytes": 877,
+      "sanitized": true
+    },
+    {
+      "file": "Replication/checkpoints/sb_rank/seed-4/summary.json",
+      "source": "Replication/runs/full/sb_rank/seed-4/summary.json",
+      "sha256": "26709b6ef20352271f415647da093e9b78123af0cc7faa3366ce5460aebb7eb2",
+      "bytes": 817
+    },
+    {
+      "file": "Replication/checkpoints/sb_rank/seed-4/epochs.csv",
+      "source": "Replication/runs/full/sb_rank/seed-4/epochs.csv",
+      "sha256": "977a211eb01171d7d72990eeb50bc1b8def7410fbe9aee564d0db9913eddb7f1",
+      "bytes": 46460
+    },
+    {
+      "file": "Replication/checkpoints/sb_rank/seed-4/score_counts.json",
+      "source": "Replication/runs/full/sb_rank/seed-4/score_counts.json",
+      "sha256": "98b5aae831e8eb21954329e033395d95e23dbffd057c1582d2058d3c0758dc6c",
+      "bytes": 1674
+    },
+    {
+      "file": "Replication/checkpoints/sb_rank/seed-4/rank_weights.json",
+      "source": "Replication/runs/full/sb_rank/seed-4/rank_weights.json",
+      "sha256": "2d40fda35ceb48e8ff5164ae64336913c6a431b3d3675f0c937ced72d33f952c",
+      "bytes": 2515
+    }
+  ],
+  "public_settings": "Local paths are relative; machine/environment fingerprints and source-code hashes are omitted. Numerical experiment configuration is retained; original run settings remain private."
+}

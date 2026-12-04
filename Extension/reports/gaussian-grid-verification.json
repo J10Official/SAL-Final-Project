@@ -1,0 +1,231 @@
+{
+  "passed": true,
+  "grid_conditions": 20,
+  "control_conditions": 1,
+  "new_runs": 11,
+  "reused_grid_runs": 9,
+  "metric_values_verified": 210,
+  "checks": [
+    {
+      "sigma": 0.0,
+      "window_size": 0,
+      "path": "Extension/runs/gaussian-validation/unsmoothed/seed-0",
+      "epochs": 100,
+      "updates": 8000,
+      "reference_metric_max_difference": 0.0,
+      "reference_check_reused_for_identical_prediction_hash": true,
+      "prediction_sha256": "0c4aa070e008b658e28dbabf5de009c4de85000e0cb1ec1d4bcde405216384f1"
+    },
+    {
+      "sigma": 0.5,
+      "window_size": 3,
+      "path": "Extension/runs/gaussian-grid/window-3/sigma-0.5/seed-0",
+      "epochs": 100,
+      "updates": 8000,
+      "reference_metric_max_difference": 0.0,
+      "reference_check_reused_for_identical_prediction_hash": false,
+      "prediction_sha256": "6ff8a37e4cb7ed016f086987c3fddf17144e820582d3f86275d8531e0f9b1034"
+    },
+    {
+      "sigma": 0.5,
+      "window_size": 5,
+      "path": "Extension/runs/gaussian-grid/window-5/sigma-0.5/seed-0",
+      "epochs": 100,
+      "updates": 8000,
+      "reference_metric_max_difference": 0.0,
+      "reference_check_reused_for_identical_prediction_hash": false,
+      "prediction_sha256": "3f26adb27acb3474d312e35b648affa2e96502625b6465141676625a50d81b23"
+    },
+    {
+      "sigma": 0.5,
+      "window_size": 7,
+      "path": "Extension/runs/gaussian-grid/window-7/sigma-0.5/seed-0",
+      "epochs": 100,
+      "updates": 8000,
+      "reference_metric_max_difference": 0.0,
+      "reference_check_reused_for_identical_prediction_hash": false,
+      "prediction_sha256": "5f0db3aa66f5632eccc43f7c293fadd641066bef23488bf85aea4133d9822bee"
+    },
+    {
+      "sigma": 0.5,
+      "window_size": 11,
+      "path": "Extension/runs/gaussian-validation/sigma-0.5/seed-0",
+      "epochs": 100,
+      "updates": 8000,
+      "reference_metric_max_difference": 0.0,
+      "reference_check_reused_for_identical_prediction_hash": true,
+      "prediction_sha256": "5f0db3aa66f5632eccc43f7c293fadd641066bef23488bf85aea4133d9822bee"
+    },
+    {
+      "sigma": 0.75,
+      "window_size": 3,
+      "path": "Extension/runs/gaussian-grid/window-3/sigma-0.75/seed-0",
+      "epochs": 100,
+      "updates": 8000,
+      "reference_metric_max_difference": 0.0,
+      "reference_check_reused_for_identical_prediction_hash": false,
+      "prediction_sha256": "ea04e8cb178a45186dc7457b9cc03a012d24ca3fb9f4c293273c73a6ba2c185a"
+    },
+    {
+      "sigma": 0.75,
+      "window_size": 5,
+      "path": "Extension/runs/gaussian-grid/window-5/sigma-0.75/seed-0",
+      "epochs": 100,
+      "updates": 8000,
+      "reference_metric_max_difference": 0.0,
+      "reference_check_reused_for_identical_prediction_hash": false,
+      "prediction_sha256": "4a1dc07a4cb06c13d74e2835ae4da10aa61206ecceb46c8fe482535e5819249b"
+    },
+    {
+      "sigma": 0.75,
+      "window_size": 7,
+      "path": "Extension/runs/gaussian-grid/window-7/sigma-0.75/seed-0",
+      "epochs": 100,
+      "updates": 8000,
+      "reference_metric_max_difference": 0.0,
+      "reference_check_reused_for_identical_prediction_hash": false,
+      "prediction_sha256": "8ec529512b8f5151dff61cfedf06b7eb738f96163f6febda88117cf277769c3d"
+    },
+    {
+      "sigma": 0.75,
+      "window_size": 11,
+      "path": "Extension/runs/gaussian-validation/sigma-0.75/seed-0",
+      "epochs": 100,
+      "updates": 8000,
+      "reference_metric_max_difference": 0.0,
+      "reference_check_reused_for_identical_prediction_hash": true,
+      "prediction_sha256": "3b17d70580dcd52bbf0c2f06afbd1739aa81bf413cab092a71f439a9c0e628be"
+    },
+    {
+      "sigma": 1.0,
+      "window_size": 3,
+      "path": "Extension/runs/gaussian-windows/window-3/sigma-1/seed-0",
+      "epochs": 100,
+      "updates": 8000,
+      "reference_metric_max_difference": 0.0,
+      "reference_check_reused_for_identical_prediction_hash": true,
+      "prediction_sha256": "d8ef273b5110c8bd7479960480c75ecd6d03e64222d9f53eeaf965e11ec6162f"
+    },
+    {
+      "sigma": 1.0,
+      "window_size": 5,
+      "path": "Extension/runs/gaussian-windows/window-5/sigma-1/seed-0",
+      "epochs": 100,
+      "updates": 8000,
+      "reference_metric_max_difference": 0.0,
+      "reference_check_reused_for_identical_prediction_hash": true,
+      "prediction_sha256": "a1e1cb2c2d2c990a2b985392c973d9bf9ca7dd1394d9e8ea35f91583afdaac8c"
+    },
+    {
+      "sigma": 1.0,
+      "window_size": 7,
+      "path": "Extension/runs/gaussian-grid/window-7/sigma-1/seed-0",
+      "epochs": 100,
+      "updates": 8000,
+      "reference_metric_max_difference": 0.0,
+      "reference_check_reused_for_identical_prediction_hash": false,
+      "prediction_sha256": "5b67acad60278e32477a15a0e98e0cad588b42b2a88853b4db5bbc513310d2b0"
+    },
+    {
+      "sigma": 1.0,
+      "window_size": 11,
+      "path": "Extension/runs/gaussian-validation/sigma-1/seed-0",
+      "epochs": 100,
+      "updates": 8000,
+      "reference_metric_max_difference": 0.0,
+      "reference_check_reused_for_identical_prediction_hash": true,
+      "prediction_sha256": "d0e3e6e9ad97317c194b6d34e4f9187111c7cf5fd599856b6deb59d15b840c4f"
+    },
+    {
+      "sigma": 1.25,
+      "window_size": 3,
+      "path": "Extension/runs/gaussian-grid/window-3/sigma-1.25/seed-0",
+      "epochs": 100,
+      "updates": 8000,
+      "reference_metric_max_difference": 0.0,
+      "reference_check_reused_for_identical_prediction_hash": false,
+      "prediction_sha256": "9bf96f3d6267998e8e802fad8be0a7da7c174fb4abd831040fb540938004e508"
+    },
+    {
+      "sigma": 1.25,
+      "window_size": 5,
+      "path": "Extension/runs/gaussian-grid/window-5/sigma-1.25/seed-0",
+      "epochs": 100,
+      "updates": 8000,
+      "reference_metric_max_difference": 0.0,
+      "reference_check_reused_for_identical_prediction_hash": false,
+      "prediction_sha256": "6b53759b411eaa2755b05db657c71f39ac8fde3ff338d9dc1d1f5b7875b2e99a"
+    },
+    {
+      "sigma": 1.25,
+      "window_size": 7,
+      "path": "Extension/runs/gaussian-grid/window-7/sigma-1.25/seed-0",
+      "epochs": 100,
+      "updates": 8000,
+      "reference_metric_max_difference": 0.0,
+      "reference_check_reused_for_identical_prediction_hash": false,
+      "prediction_sha256": "87592bf726dd9036ecfb996396910fd211d96452713631df939fdb3d57be8119"
+    },
+    {
+      "sigma": 1.25,
+      "window_size": 11,
+      "path": "Extension/runs/gaussian-validation/sigma-1.25/seed-0",
+      "epochs": 100,
+      "updates": 8000,
+      "reference_metric_max_difference": 0.0,
+      "reference_check_reused_for_identical_prediction_hash": true,
+      "prediction_sha256": "136da75cd471e5b6c6009e563b08310772957a917c44f299367dd09c6c3c35e1"
+    },
+    {
+      "sigma": 1.5,
+      "window_size": 3,
+      "path": "Extension/runs/gaussian-windows/window-3/sigma-1.5/seed-0",
+      "epochs": 100,
+      "updates": 8000,
+      "reference_metric_max_difference": 0.0,
+      "reference_check_reused_for_identical_prediction_hash": true,
+      "prediction_sha256": "f2809e7b377df19f27dcb295071e3d2168de8ce4a29e4d0983b805ed0ac9efeb"
+    },
+    {
+      "sigma": 1.5,
+      "window_size": 5,
+      "path": "Extension/runs/gaussian-windows/window-5/sigma-1.5/seed-0",
+      "epochs": 100,
+      "updates": 8000,
+      "reference_metric_max_difference": 0.0,
+      "reference_check_reused_for_identical_prediction_hash": true,
+      "prediction_sha256": "a0fed8af3060a2fdf2d28128dfbd920fd29496b0eef310696369b3d43fd7adf6"
+    },
+    {
+      "sigma": 1.5,
+      "window_size": 7,
+      "path": "Extension/runs/gaussian-grid/window-7/sigma-1.5/seed-0",
+      "epochs": 100,
+      "updates": 8000,
+      "reference_metric_max_difference": 0.0,
+      "reference_check_reused_for_identical_prediction_hash": false,
+      "prediction_sha256": "00a2466f3cc1ae315bacde92431af3913d414f9f67f151e01b0dab8b0e4b63b8"
+    },
+    {
+      "sigma": 1.5,
+      "window_size": 11,
+      "path": "Extension/runs/gaussian-validation/sigma-1.5/seed-0",
+      "epochs": 100,
+      "updates": 8000,
+      "reference_metric_max_difference": 0.0,
+      "reference_check_reused_for_identical_prediction_hash": true,
+      "prediction_sha256": "316ddc17d7cdae0e6c1e65e4f569c399e4a5e35d6b203a76926b31ddc2368b66"
+    }
+  ],
+  "reference_metric_max_difference": 0.0,
+  "source_sha256": {
+    "Extension/code/smoothing.py": "5ed01fce7327fb4b2441c6208e0cef4be95c23393d5228c387e3fea9211a95a9",
+    "Extension/code/train_smoothing.py": "f45a271617bfd14af2b6ef47ab064976dcf783d8ee5353191e866d5894963a17",
+    "Replication/code/data.py": "5b5f3581f8a35a34eb44b6c5fa25b864004ade79445a1ac6ef5ccfc5b640bbdd",
+    "Replication/code/model.py": "f1d4ea03ca69b0915e66fb49ffa983f32b33dc8c69d4e8fc4bd136c1ecdc04bd",
+    "Replication/code/train.py": "a793f6819a3a8e5bab9d1862df94b4a589b6931c9828e8b495769baedf037889",
+    "Replication/code/evaluate.py": "888241cfc5ba1ef096e1a164edf843b040d0adeb8b48678626d3f8f3aa5d5243",
+    "Extension/code/grid_search.py": "f685165e34ca5ef5e23ec1786d1b66bbb8e0597fc46e70b654f4ddf652c2da4e",
+    "Extension/code/window_ablation.py": "55a7a7f51d9dbf16a411a70043dc52fde04a20629bcf2783a9b8ed731a054c17"
+  }
+}

@@ -1,0 +1,113 @@
+{
+  "per_metric_best": [
+    {
+      "metric": "phone_mse",
+      "sigma": 1.5,
+      "baseline": 0.14544200897216797,
+      "value": 0.1421726793050766,
+      "change_from_baseline": -0.0032693296670913696
+    },
+    {
+      "metric": "phone_pcc",
+      "sigma": 1.5,
+      "baseline": 0.589601513729169,
+      "value": 0.6046708293029375,
+      "change_from_baseline": 0.01506931557376845
+    },
+    {
+      "metric": "word_accuracy_pcc",
+      "sigma": 2.0,
+      "baseline": 0.5484396813347375,
+      "value": 0.5503828125522952,
+      "change_from_baseline": 0.0019431312175576254
+    },
+    {
+      "metric": "word_stress_pcc",
+      "sigma": 1.0,
+      "baseline": 0.26187876122233344,
+      "value": 0.26494119774933256,
+      "change_from_baseline": 0.0030624365269991127
+    },
+    {
+      "metric": "word_total_pcc",
+      "sigma": 2.0,
+      "baseline": 0.5487608191140984,
+      "value": 0.5574063238802168,
+      "change_from_baseline": 0.008645504766118473
+    },
+    {
+      "metric": "utterance_accuracy_pcc",
+      "sigma": 0.75,
+      "baseline": 0.7931238942424502,
+      "value": 0.8050555086412309,
+      "change_from_baseline": 0.011931614398780654
+    },
+    {
+      "metric": "utterance_completeness_pcc",
+      "sigma": 1.5,
+      "baseline": 0.14597292402828574,
+      "value": 0.17378052788124704,
+      "change_from_baseline": 0.0278076038529613
+    },
+    {
+      "metric": "utterance_fluency_pcc",
+      "sigma": 0.75,
+      "baseline": 0.82463618246369,
+      "value": 0.8286292800216554,
+      "change_from_baseline": 0.003993097557965397
+    },
+    {
+      "metric": "utterance_prosody_pcc",
+      "sigma": 0.5,
+      "baseline": 0.8047817306218592,
+      "value": 0.8092101100050457,
+      "change_from_baseline": 0.00442837938318652
+    },
+    {
+      "metric": "utterance_total_pcc",
+      "sigma": 1.5,
+      "baseline": 0.8073762030893195,
+      "value": 0.8175120928526636,
+      "change_from_baseline": 0.01013588976334412
+    }
+  ],
+  "post_hoc_mean_nine_pcc": [
+    {
+      "sigma": 0.0,
+      "mean_nine_pcc": 0.5916190788717715
+    },
+    {
+      "sigma": 0.25,
+      "mean_nine_pcc": 0.5904959090820476
+    },
+    {
+      "sigma": 0.5,
+      "mean_nine_pcc": 0.5942184874908623
+    },
+    {
+      "sigma": 0.75,
+      "mean_nine_pcc": 0.5963537479426342
+    },
+    {
+      "sigma": 1.0,
+      "mean_nine_pcc": 0.5960685365353291
+    },
+    {
+      "sigma": 1.25,
+      "mean_nine_pcc": 0.5914860343152424
+    },
+    {
+      "sigma": 1.5,
+      "mean_nine_pcc": 0.5975318516600063
+    },
+    {
+      "sigma": 1.75,
+      "mean_nine_pcc": 0.5938543132655616
+    },
+    {
+      "sigma": 2.0,
+      "mean_nine_pcc": 0.5939456682478319
+    }
+  ],
+  "primary_selection_unchanged": "word_stress_pcc"
+}

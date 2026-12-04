@@ -1,0 +1,56 @@
+{
+  "feature_root": "Original/datasets/gopt-features",
+  "output_root": "Replication/runs/full",
+  "variants": [
+    "gopt",
+    "sb_num",
+    "sb_rank"
+  ],
+  "seeds": [
+    0,
+    1,
+    2,
+    3,
+    4
+  ],
+  "epochs": 100,
+  "batch_size": 25,
+  "evaluation_batch_size": 2500,
+  "embedding_size": 24,
+  "depth": 3,
+  "heads": 1,
+  "learning_rate": 0.001,
+  "weight_decay": 5e-07,
+  "adam_betas": [
+    0.95,
+    0.999
+  ],
+  "beta": 0.9,
+  "warmup_steps": 100,
+  "decay_epochs": [
+    20,
+    25,
+    30,
+    35,
+    40,
+    45,
+    50,
+    55,
+    60,
+    65,
+    70,
+    75,
+    80,
+    85,
+    90,
+    95
+  ],
+  "decay_factor": 0.5,
+  "rank_order": "ascending_count",
+  "rank_ties": "average",
+  "rank_normalization": "maximum_rank",
+  "cpu_threads": 4,
+  "seed": 3,
+  "variant": "sb_rank",
+  "parameters": 26577
+}

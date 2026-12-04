@@ -1,0 +1,36 @@
+# Local downloads, generated previews, and Python environments
+/Internal/
+__pycache__/
+*.py[cod]
+.venv/
+.env
+.env.*
+!.env.example
+
+# Raw public data can be restored from the pinned sources.
+/Original/datasets/*/raw/
+/Original/datasets/gopt-features/
+# The original result archives remain in code/TextPA/results/.
+/Original/results/authors/
+/Original/models/weights/
+/Replication/runs/
+/Extension/runs/
+
+# Private planning, course material and slide exports (including future copies).
+/AGENTS.md
+/Slides and material/
+*.ppt
+*.pptx
+*.odp
+*.key
+*[Pp]lanning*.md
+[Pp][Ll][Aa][Nn][Nn][Ii][Nn][Gg]*.md
+*[Pp]resentation*.pdf
+*[Ss]lides*.pdf
+/Replication/inference-output/
+
+# Downloaded reference repositories stay local; pinned sources are indexed in Original/README.md.
+/Original/code/
+/Original/paper/
+/Original/models/
+/Original/results/

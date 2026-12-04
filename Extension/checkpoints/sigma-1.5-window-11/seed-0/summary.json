@@ -1,0 +1,22 @@
+{
+  "condition": "sigma-1.5-window-11",
+  "sigma": 1.5,
+  "window_size": 11,
+  "seed": 0,
+  "epochs": 100,
+  "parameters": 26577,
+  "updates": 10000,
+  "total_epoch_seconds": 214.1294069001451,
+  "final_test_metrics": {
+    "phone_mse": 0.08410432189702988,
+    "phone_pcc": 0.618310856454861,
+    "utterance_accuracy_pcc": 0.7194675530597191,
+    "utterance_completeness_pcc": 0.2890147869486761,
+    "utterance_fluency_pcc": 0.7556891708090935,
+    "utterance_prosody_pcc": 0.7634507566307892,
+    "utterance_total_pcc": 0.7499046783013295,
+    "word_accuracy_pcc": 0.5367402811950267,
+    "word_stress_pcc": 0.3590125575374933,
+    "word_total_pcc": 0.550507956302135
+  }
+}

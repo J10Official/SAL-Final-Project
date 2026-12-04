@@ -1,0 +1,70 @@
+{
+  "feature_root": "Original/datasets/gopt-features",
+  "output_root": "Extension/runs/gaussian-full",
+  "variants": [
+    "sb_num"
+  ],
+  "seeds": [
+    0,
+    1,
+    2,
+    3,
+    4
+  ],
+  "epochs": 100,
+  "batch_size": 25,
+  "evaluation_batch_size": 2500,
+  "embedding_size": 24,
+  "depth": 3,
+  "heads": 1,
+  "learning_rate": 0.001,
+  "weight_decay": 5e-07,
+  "adam_betas": [
+    0.95,
+    0.999
+  ],
+  "beta": 0.9,
+  "warmup_steps": 100,
+  "decay_epochs": [
+    20,
+    25,
+    30,
+    35,
+    40,
+    45,
+    50,
+    55,
+    60,
+    65,
+    70,
+    75,
+    80,
+    85,
+    90,
+    95
+  ],
+  "decay_factor": 0.5,
+  "rank_order": "ascending_count",
+  "rank_ties": "average",
+  "rank_normalization": "maximum_rank",
+  "cpu_threads": 4,
+  "boundary": "half_sample_reflection",
+  "minimum_effective_count": 1.0,
+  "seed": 4,
+  "name": "sigma-1-window-5",
+  "sigma": 1.0,
+  "window_size": 5,
+  "selection": "highest validation word-stress PCC",
+  "kernel_radius": 2,
+  "evaluation_split": "official_test",
+  "parameters": 26577,
+  "kernel": [
+    0.05448868454964294,
+    0.24420134200323332,
+    0.4026199468942474,
+    0.24420134200323332,
+    0.05448868454964294
+  ],
+  "training_recordings": 2500,
+  "test_recordings": 2500
+}

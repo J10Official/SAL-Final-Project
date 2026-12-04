@@ -1,0 +1,24 @@
+{
+  "variant": "gopt",
+  "seed": 3,
+  "epochs": 100,
+  "parameters": 26577,
+  "updates": 10000,
+  "total_epoch_seconds": 204.70777820015792,
+  "mean_epoch_seconds": 2.0470777820015793,
+  "steady_epoch_seconds": 2.0482619252541534,
+  "peak_cuda_allocated_mib": 307.6572265625,
+  "peak_cuda_reserved_mib": 498.0,
+  "final_test_metrics": {
+    "phone_mse": 0.08877722918987274,
+    "phone_pcc": 0.5972388547357724,
+    "utterance_accuracy_pcc": 0.7069236875442935,
+    "utterance_completeness_pcc": 0.26124833321244123,
+    "utterance_fluency_pcc": 0.7530757222695158,
+    "utterance_prosody_pcc": 0.749797380094845,
+    "utterance_total_pcc": 0.7259201382175688,
+    "word_accuracy_pcc": 0.5146198817926131,
+    "word_stress_pcc": 0.3576568134109898,
+    "word_total_pcc": 0.5303481082292417
+  }
+}

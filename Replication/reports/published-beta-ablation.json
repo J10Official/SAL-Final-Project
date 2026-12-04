@@ -1,0 +1,10 @@
+{
+  "source": "https://www.isca-archive.org/interspeech_2023/do23b_interspeech.pdf",
+  "figure": 4,
+  "approximate": true,
+  "precision": "Visually digitized to approximately 0.01 PCC from the embedded Figure 4; not released numerical results.",
+  "beta": [0.5, 0.8, 0.9, 0.99, 0.999],
+  "word_stress_pcc": [0.30, 0.27, 0.35, 0.18, 0.15],
+  "utterance_completeness_pcc": [0.21, 0.14, 0.35, 0.18, 0.13],
+  "note": "Figure 4's beta-0.9 points differ from the paper's Table 1/2 values (stress 0.386, completeness 0.427). These series reproduce the plotted ablation rather than replacing the separate published table values."
+}

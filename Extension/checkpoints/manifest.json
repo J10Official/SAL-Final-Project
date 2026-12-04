@@ -1,0 +1,376 @@
+{
+  "selection": "final.pt is epoch 100; no separate best extension checkpoint was saved",
+  "files": [
+    {
+      "file": "Extension/checkpoints/sigma-1.5-window-11/seed-0/final.pt",
+      "source": "Extension/runs/gaussian-full/sigma-1.5-window-11/seed-0/final.pt",
+      "sha256": "9406502fc858bf5889ba95576d8dbac6099f7c77cbddb90dbbdd0db5ef14496d",
+      "bytes": 130499
+    },
+    {
+      "file": "Extension/checkpoints/sigma-1.5-window-11/seed-0/settings.json",
+      "source": "Extension/runs/gaussian-full/sigma-1.5-window-11/seed-0/settings.json",
+      "sha256": "d1c5dee56efb0ca289bec748f932244da98aad0ff6c3c4af1b4932ac12690f3e",
+      "bytes": 1480,
+      "sanitized": true
+    },
+    {
+      "file": "Extension/checkpoints/sigma-1.5-window-11/seed-0/summary.json",
+      "source": "Extension/runs/gaussian-full/sigma-1.5-window-11/seed-0/summary.json",
+      "sha256": "616f6031b858af14034fd68d99cd02cf13dff9cf89e88ac8e12ab599d248e230",
+      "bytes": 699
+    },
+    {
+      "file": "Extension/checkpoints/sigma-1.5-window-11/seed-0/epochs.csv",
+      "source": "Extension/runs/gaussian-full/sigma-1.5-window-11/seed-0/epochs.csv",
+      "sha256": "0fbbe5c1212d109b19a506d1d5593736d55d2e68eb6f73f057752e6796af6222",
+      "bytes": 46635
+    },
+    {
+      "file": "Extension/checkpoints/sigma-1.5-window-11/seed-0/count_tables.json",
+      "source": "Extension/runs/gaussian-full/sigma-1.5-window-11/seed-0/count_tables.json",
+      "sha256": "c06972c8944992efee141799f073f69b199af087eb0c1d52678adb2ed86a071a",
+      "bytes": 8357
+    },
+    {
+      "file": "Extension/checkpoints/sigma-1.5-window-11/seed-0/weight_diagnostics.json",
+      "source": "Extension/runs/gaussian-full/sigma-1.5-window-11/seed-0/weight_diagnostics.json",
+      "sha256": "58b30b08590782ba229d57c2cee5e3a8bf5e6af3fb0ef6edcb62f2299dd415c5",
+      "bytes": 1544
+    },
+    {
+      "file": "Extension/checkpoints/sigma-1.5-window-11/seed-1/final.pt",
+      "source": "Extension/runs/gaussian-full/sigma-1.5-window-11/seed-1/final.pt",
+      "sha256": "ac57feead8d406c967fd24b29e43482d90b857b64db5f270f177d2fd0720a9fb",
+      "bytes": 130499
+    },
+    {
+      "file": "Extension/checkpoints/sigma-1.5-window-11/seed-1/settings.json",
+      "source": "Extension/runs/gaussian-full/sigma-1.5-window-11/seed-1/settings.json",
+      "sha256": "e241e696cb3f26cf8b35b6d63badbb9c853350fa0ca539c6b24754b1e3d4b083",
+      "bytes": 1480,
+      "sanitized": true
+    },
+    {
+      "file": "Extension/checkpoints/sigma-1.5-window-11/seed-1/summary.json",
+      "source": "Extension/runs/gaussian-full/sigma-1.5-window-11/seed-1/summary.json",
+      "sha256": "e1cb98139480f733d6046df0bb09960299f9c9cbcff2474ff2d4c0c26350c353",
+      "bytes": 701
+    },
+    {
+      "file": "Extension/checkpoints/sigma-1.5-window-11/seed-1/epochs.csv",
+      "source": "Extension/runs/gaussian-full/sigma-1.5-window-11/seed-1/epochs.csv",
+      "sha256": "01c18c844f0321cad2a77a2bc429e1a1d226a84874a636e69389e7b3e3257ce6",
+      "bytes": 46617
+    },
+    {
+      "file": "Extension/checkpoints/sigma-1.5-window-11/seed-1/count_tables.json",
+      "source": "Extension/runs/gaussian-full/sigma-1.5-window-11/seed-1/count_tables.json",
+      "sha256": "c06972c8944992efee141799f073f69b199af087eb0c1d52678adb2ed86a071a",
+      "bytes": 8357
+    },
+    {
+      "file": "Extension/checkpoints/sigma-1.5-window-11/seed-1/weight_diagnostics.json",
+      "source": "Extension/runs/gaussian-full/sigma-1.5-window-11/seed-1/weight_diagnostics.json",
+      "sha256": "58b30b08590782ba229d57c2cee5e3a8bf5e6af3fb0ef6edcb62f2299dd415c5",
+      "bytes": 1544
+    },
+    {
+      "file": "Extension/checkpoints/sigma-1.5-window-11/seed-2/final.pt",
+      "source": "Extension/runs/gaussian-full/sigma-1.5-window-11/seed-2/final.pt",
+      "sha256": "cb1a6ff771942816233edf8c90f8dbc5c3e18845a40f4fbdda4853f3deb5a75c",
+      "bytes": 130499
+    },
+    {
+      "file": "Extension/checkpoints/sigma-1.5-window-11/seed-2/settings.json",
+      "source": "Extension/runs/gaussian-full/sigma-1.5-window-11/seed-2/settings.json",
+      "sha256": "54287f605c52af77a0d933180c90d245ded1f9876f1a69424a0b08a13477cbe4",
+      "bytes": 1480,
+      "sanitized": true
+    },
+    {
+      "file": "Extension/checkpoints/sigma-1.5-window-11/seed-2/summary.json",
+      "source": "Extension/runs/gaussian-full/sigma-1.5-window-11/seed-2/summary.json",
+      "sha256": "89d95bcbdabd89005b92a71115087fb9cf5c06aaadf658569fd73d86a56105e4",
+      "bytes": 700
+    },
+    {
+      "file": "Extension/checkpoints/sigma-1.5-window-11/seed-2/epochs.csv",
+      "source": "Extension/runs/gaussian-full/sigma-1.5-window-11/seed-2/epochs.csv",
+      "sha256": "f280796fddca0e29825cdd7ddfcee499b55e7093f0b00f758ecae7f3a16eebb5",
+      "bytes": 46702
+    },
+    {
+      "file": "Extension/checkpoints/sigma-1.5-window-11/seed-2/count_tables.json",
+      "source": "Extension/runs/gaussian-full/sigma-1.5-window-11/seed-2/count_tables.json",
+      "sha256": "c06972c8944992efee141799f073f69b199af087eb0c1d52678adb2ed86a071a",
+      "bytes": 8357
+    },
+    {
+      "file": "Extension/checkpoints/sigma-1.5-window-11/seed-2/weight_diagnostics.json",
+      "source": "Extension/runs/gaussian-full/sigma-1.5-window-11/seed-2/weight_diagnostics.json",
+      "sha256": "58b30b08590782ba229d57c2cee5e3a8bf5e6af3fb0ef6edcb62f2299dd415c5",
+      "bytes": 1544
+    },
+    {
+      "file": "Extension/checkpoints/sigma-1.5-window-11/seed-3/final.pt",
+      "source": "Extension/runs/gaussian-full/sigma-1.5-window-11/seed-3/final.pt",
+      "sha256": "5e7fdf6432e69ee74fb9a0a05d479884bc2b67450383580313dddda043fac355",
+      "bytes": 130499
+    },
+    {
+      "file": "Extension/checkpoints/sigma-1.5-window-11/seed-3/settings.json",
+      "source": "Extension/runs/gaussian-full/sigma-1.5-window-11/seed-3/settings.json",
+      "sha256": "5aff4dd8f4b01a9864128f1badb0658322b1a08067b96dbbf5a9be02d88d97a6",
+      "bytes": 1480,
+      "sanitized": true
+    },
+    {
+      "file": "Extension/checkpoints/sigma-1.5-window-11/seed-3/summary.json",
+      "source": "Extension/runs/gaussian-full/sigma-1.5-window-11/seed-3/summary.json",
+      "sha256": "879d3b7d76ad1cd0052af656c4bd18402f71812d9435e0c30dc29e06a3ce95ff",
+      "bytes": 701
+    },
+    {
+      "file": "Extension/checkpoints/sigma-1.5-window-11/seed-3/epochs.csv",
+      "source": "Extension/runs/gaussian-full/sigma-1.5-window-11/seed-3/epochs.csv",
+      "sha256": "5e7e0556c969a269b5e3db236f88c86ff5982b84c374779b0f2708a5b99970e3",
+      "bytes": 46609
+    },
+    {
+      "file": "Extension/checkpoints/sigma-1.5-window-11/seed-3/count_tables.json",
+      "source": "Extension/runs/gaussian-full/sigma-1.5-window-11/seed-3/count_tables.json",
+      "sha256": "c06972c8944992efee141799f073f69b199af087eb0c1d52678adb2ed86a071a",
+      "bytes": 8357
+    },
+    {
+      "file": "Extension/checkpoints/sigma-1.5-window-11/seed-3/weight_diagnostics.json",
+      "source": "Extension/runs/gaussian-full/sigma-1.5-window-11/seed-3/weight_diagnostics.json",
+      "sha256": "58b30b08590782ba229d57c2cee5e3a8bf5e6af3fb0ef6edcb62f2299dd415c5",
+      "bytes": 1544
+    },
+    {
+      "file": "Extension/checkpoints/sigma-1.5-window-11/seed-4/final.pt",
+      "source": "Extension/runs/gaussian-full/sigma-1.5-window-11/seed-4/final.pt",
+      "sha256": "32424323983132752ac034379a8859c82ff7dffb82ffc29d624f912058fae071",
+      "bytes": 130499
+    },
+    {
+      "file": "Extension/checkpoints/sigma-1.5-window-11/seed-4/settings.json",
+      "source": "Extension/runs/gaussian-full/sigma-1.5-window-11/seed-4/settings.json",
+      "sha256": "3e924ecec93709f34c48c80a63841f50c428eac141e0aaabc687a6ba32d3b8b6",
+      "bytes": 1480,
+      "sanitized": true
+    },
+    {
+      "file": "Extension/checkpoints/sigma-1.5-window-11/seed-4/summary.json",
+      "source": "Extension/runs/gaussian-full/sigma-1.5-window-11/seed-4/summary.json",
+      "sha256": "c9a373e49f0ed99fd85ce581086e0df0c4239f03f6e0cba0902a22f690844557",
+      "bytes": 703
+    },
+    {
+      "file": "Extension/checkpoints/sigma-1.5-window-11/seed-4/epochs.csv",
+      "source": "Extension/runs/gaussian-full/sigma-1.5-window-11/seed-4/epochs.csv",
+      "sha256": "cf1d83fc2cc98b1c6864c5d8cd67a846d48565571ed125bffd86b7edaff072cb",
+      "bytes": 46634
+    },
+    {
+      "file": "Extension/checkpoints/sigma-1.5-window-11/seed-4/count_tables.json",
+      "source": "Extension/runs/gaussian-full/sigma-1.5-window-11/seed-4/count_tables.json",
+      "sha256": "c06972c8944992efee141799f073f69b199af087eb0c1d52678adb2ed86a071a",
+      "bytes": 8357
+    },
+    {
+      "file": "Extension/checkpoints/sigma-1.5-window-11/seed-4/weight_diagnostics.json",
+      "source": "Extension/runs/gaussian-full/sigma-1.5-window-11/seed-4/weight_diagnostics.json",
+      "sha256": "58b30b08590782ba229d57c2cee5e3a8bf5e6af3fb0ef6edcb62f2299dd415c5",
+      "bytes": 1544
+    },
+    {
+      "file": "Extension/checkpoints/sigma-1-window-5/seed-0/final.pt",
+      "source": "Extension/runs/gaussian-full/sigma-1-window-5/seed-0/final.pt",
+      "sha256": "0a54d6326c3e5d1e6fded48f51021e60f8ac495d9a3304c1f25ffafc982f8c26",
+      "bytes": 130499
+    },
+    {
+      "file": "Extension/checkpoints/sigma-1-window-5/seed-0/settings.json",
+      "source": "Extension/runs/gaussian-full/sigma-1-window-5/seed-0/settings.json",
+      "sha256": "7dc2750fdc42b335dbaeadc754a6c6cd782dad0a2462e429963ca4650efa4ee3",
+      "bytes": 1301,
+      "sanitized": true
+    },
+    {
+      "file": "Extension/checkpoints/sigma-1-window-5/seed-0/summary.json",
+      "source": "Extension/runs/gaussian-full/sigma-1-window-5/seed-0/summary.json",
+      "sha256": "65fc57c087e376ae2805203fd6ddbaf00c4da921ace8df2a78cde2075aed68e7",
+      "bytes": 699
+    },
+    {
+      "file": "Extension/checkpoints/sigma-1-window-5/seed-0/epochs.csv",
+      "source": "Extension/runs/gaussian-full/sigma-1-window-5/seed-0/epochs.csv",
+      "sha256": "4a12b08083d0192063f7699cdf2051c1acaeb3a93399eb853de15780f40a4db3",
+      "bytes": 46721
+    },
+    {
+      "file": "Extension/checkpoints/sigma-1-window-5/seed-0/count_tables.json",
+      "source": "Extension/runs/gaussian-full/sigma-1-window-5/seed-0/count_tables.json",
+      "sha256": "7283e9ff7953f18023b8ba644fc4539d305298cc19850a09d4a7223f0095f606",
+      "bytes": 8181
+    },
+    {
+      "file": "Extension/checkpoints/sigma-1-window-5/seed-0/weight_diagnostics.json",
+      "source": "Extension/runs/gaussian-full/sigma-1-window-5/seed-0/weight_diagnostics.json",
+      "sha256": "7f30ff598c438249c6b5cac4c922ba40744e13dc0f9aa890ef1608e55044f992",
+      "bytes": 1540
+    },
+    {
+      "file": "Extension/checkpoints/sigma-1-window-5/seed-1/final.pt",
+      "source": "Extension/runs/gaussian-full/sigma-1-window-5/seed-1/final.pt",
+      "sha256": "145cdb61741511013373e1bb614c017665069570cda1c7f2b800f73c3cc1b023",
+      "bytes": 130499
+    },
+    {
+      "file": "Extension/checkpoints/sigma-1-window-5/seed-1/settings.json",
+      "source": "Extension/runs/gaussian-full/sigma-1-window-5/seed-1/settings.json",
+      "sha256": "4fa8b2db1a4ef089b0cf63943f259b3b844dc64cfb96b342c6d99ceb13612823",
+      "bytes": 1301,
+      "sanitized": true
+    },
+    {
+      "file": "Extension/checkpoints/sigma-1-window-5/seed-1/summary.json",
+      "source": "Extension/runs/gaussian-full/sigma-1-window-5/seed-1/summary.json",
+      "sha256": "88214f12a6218072e405c027789b4952d493b30f5c762a909518053e83212160",
+      "bytes": 699
+    },
+    {
+      "file": "Extension/checkpoints/sigma-1-window-5/seed-1/epochs.csv",
+      "source": "Extension/runs/gaussian-full/sigma-1-window-5/seed-1/epochs.csv",
+      "sha256": "99d33126b82715e96d572fa99d93e7e3964b4a141733c603302f27025e049dc3",
+      "bytes": 46701
+    },
+    {
+      "file": "Extension/checkpoints/sigma-1-window-5/seed-1/count_tables.json",
+      "source": "Extension/runs/gaussian-full/sigma-1-window-5/seed-1/count_tables.json",
+      "sha256": "7283e9ff7953f18023b8ba644fc4539d305298cc19850a09d4a7223f0095f606",
+      "bytes": 8181
+    },
+    {
+      "file": "Extension/checkpoints/sigma-1-window-5/seed-1/weight_diagnostics.json",
+      "source": "Extension/runs/gaussian-full/sigma-1-window-5/seed-1/weight_diagnostics.json",
+      "sha256": "7f30ff598c438249c6b5cac4c922ba40744e13dc0f9aa890ef1608e55044f992",
+      "bytes": 1540
+    },
+    {
+      "file": "Extension/checkpoints/sigma-1-window-5/seed-2/final.pt",
+      "source": "Extension/runs/gaussian-full/sigma-1-window-5/seed-2/final.pt",
+      "sha256": "46ee57efe4620b5fcfbb1d93453fcf4a9a6cc4d134f843078ed41787a9cd748c",
+      "bytes": 130499
+    },
+    {
+      "file": "Extension/checkpoints/sigma-1-window-5/seed-2/settings.json",
+      "source": "Extension/runs/gaussian-full/sigma-1-window-5/seed-2/settings.json",
+      "sha256": "3b21f93f8a52b9d697625df8b10728ab36750a806acf80ad519b308fb2219dc3",
+      "bytes": 1301,
+      "sanitized": true
+    },
+    {
+      "file": "Extension/checkpoints/sigma-1-window-5/seed-2/summary.json",
+      "source": "Extension/runs/gaussian-full/sigma-1-window-5/seed-2/summary.json",
+      "sha256": "7198c6a535fb9aac29a48d77821ee3afb09a36f5211162b3f84a5fcc51bb2940",
+      "bytes": 699
+    },
+    {
+      "file": "Extension/checkpoints/sigma-1-window-5/seed-2/epochs.csv",
+      "source": "Extension/runs/gaussian-full/sigma-1-window-5/seed-2/epochs.csv",
+      "sha256": "1fdf9d6b7c2b34f5113d4e84a4e4f164962ef92d2cc4416be888b109df5e6770",
+      "bytes": 46666
+    },
+    {
+      "file": "Extension/checkpoints/sigma-1-window-5/seed-2/count_tables.json",
+      "source": "Extension/runs/gaussian-full/sigma-1-window-5/seed-2/count_tables.json",
+      "sha256": "7283e9ff7953f18023b8ba644fc4539d305298cc19850a09d4a7223f0095f606",
+      "bytes": 8181
+    },
+    {
+      "file": "Extension/checkpoints/sigma-1-window-5/seed-2/weight_diagnostics.json",
+      "source": "Extension/runs/gaussian-full/sigma-1-window-5/seed-2/weight_diagnostics.json",
+      "sha256": "7f30ff598c438249c6b5cac4c922ba40744e13dc0f9aa890ef1608e55044f992",
+      "bytes": 1540
+    },
+    {
+      "file": "Extension/checkpoints/sigma-1-window-5/seed-3/final.pt",
+      "source": "Extension/runs/gaussian-full/sigma-1-window-5/seed-3/final.pt",
+      "sha256": "65fea0700069ab41ebb72cad500b3de668311f1bb57055b5e743e740e60171e4",
+      "bytes": 130499
+    },
+    {
+      "file": "Extension/checkpoints/sigma-1-window-5/seed-3/settings.json",
+      "source": "Extension/runs/gaussian-full/sigma-1-window-5/seed-3/settings.json",
+      "sha256": "a59ebe10635209b92aa7a0b5c1db7ff0a0ce1ebff3cbeb70a72a86ca14dcaf25",
+      "bytes": 1301,
+      "sanitized": true
+    },
+    {
+      "file": "Extension/checkpoints/sigma-1-window-5/seed-3/summary.json",
+      "source": "Extension/runs/gaussian-full/sigma-1-window-5/seed-3/summary.json",
+      "sha256": "db8a9de060b84bfedcfd8e8a1aeeb4993ba5f158d54deec0ec0297955ffd23fd",
+      "bytes": 698
+    },
+    {
+      "file": "Extension/checkpoints/sigma-1-window-5/seed-3/epochs.csv",
+      "source": "Extension/runs/gaussian-full/sigma-1-window-5/seed-3/epochs.csv",
+      "sha256": "ed8f517bf4c2abdd59c888c9516b73078b4af26a40df07a858126a47515065e0",
+      "bytes": 46662
+    },
+    {
+      "file": "Extension/checkpoints/sigma-1-window-5/seed-3/count_tables.json",
+      "source": "Extension/runs/gaussian-full/sigma-1-window-5/seed-3/count_tables.json",
+      "sha256": "7283e9ff7953f18023b8ba644fc4539d305298cc19850a09d4a7223f0095f606",
+      "bytes": 8181
+    },
+    {
+      "file": "Extension/checkpoints/sigma-1-window-5/seed-3/weight_diagnostics.json",
+      "source": "Extension/runs/gaussian-full/sigma-1-window-5/seed-3/weight_diagnostics.json",
+      "sha256": "7f30ff598c438249c6b5cac4c922ba40744e13dc0f9aa890ef1608e55044f992",
+      "bytes": 1540
+    },
+    {
+      "file": "Extension/checkpoints/sigma-1-window-5/seed-4/final.pt",
+      "source": "Extension/runs/gaussian-full/sigma-1-window-5/seed-4/final.pt",
+      "sha256": "6e382de04289a05f12c4ff29c79b22d1ddfb63e12725c1c8a47f1c20ab5c1883",
+      "bytes": 130499
+    },
+    {
+      "file": "Extension/checkpoints/sigma-1-window-5/seed-4/settings.json",
+      "source": "Extension/runs/gaussian-full/sigma-1-window-5/seed-4/settings.json",
+      "sha256": "b2640c662b98d84fc52b7be65bb4121fa2fc2c1221f871b51160658aefd85c16",
+      "bytes": 1301,
+      "sanitized": true
+    },
+    {
+      "file": "Extension/checkpoints/sigma-1-window-5/seed-4/summary.json",
+      "source": "Extension/runs/gaussian-full/sigma-1-window-5/seed-4/summary.json",
+      "sha256": "45edab0992070c4875f1bb7995b0a430c6342fb56284e3d4e5796586242e61e0",
+      "bytes": 698
+    },
+    {
+      "file": "Extension/checkpoints/sigma-1-window-5/seed-4/epochs.csv",
+      "source": "Extension/runs/gaussian-full/sigma-1-window-5/seed-4/epochs.csv",
+      "sha256": "4c375195dae489d511240e939f43362b9ebbb55b9a5eaa3d1cd47b1c29f77db6",
+      "bytes": 46630
+    },
+    {
+      "file": "Extension/checkpoints/sigma-1-window-5/seed-4/count_tables.json",
+      "source": "Extension/runs/gaussian-full/sigma-1-window-5/seed-4/count_tables.json",
+      "sha256": "7283e9ff7953f18023b8ba644fc4539d305298cc19850a09d4a7223f0095f606",
+      "bytes": 8181
+    },
+    {
+      "file": "Extension/checkpoints/sigma-1-window-5/seed-4/weight_diagnostics.json",
+      "source": "Extension/runs/gaussian-full/sigma-1-window-5/seed-4/weight_diagnostics.json",
+      "sha256": "7f30ff598c438249c6b5cac4c922ba40744e13dc0f9aa890ef1608e55044f992",
+      "bytes": 1540
+    }
+  ],
+  "public_settings": "Local paths are relative; machine/environment fingerprints and source-code hashes are omitted. Numerical experiment configuration is retained; original run settings remain private."
+}
