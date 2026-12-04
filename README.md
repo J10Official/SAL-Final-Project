@@ -62,7 +62,17 @@ Original/datasets/speechocean762/raw/
 
 `{tr,te}` means separate train/test files. Valid features are normalized using `(x - 3.203) / 4.045`. Word/utterance targets are divided by five to the 0–2 scale. Word targets repeat at phone positions during training; evaluation averages each word's predictions over its phones. Padding is excluded from loss/metrics.
 
-**Public Google Drive test-set mirror:** pending. The official download is available above, but the course specifically requests a public Drive link. Model-ready test inputs are the four `te_*.npy` files and `te_keys_phn.csv`; raw audio is upstream of this model.
+**Included official test set:** [Download the model-ready test ZIP](Original/datasets/speechocean762/model-ready-official-test.zip) (2,500 recordings; 15.3 MiB). It contains the four `te_*.npy` files, `te_keys_phn.csv`, a checksum manifest and source attribution. These are the released GoP features and human labels used by our models; raw audio is available from SpeechOcean762 above. Training data are needed only for training.
+
+Extract the included archive from the repository root before running the inference command below:
+
+```powershell
+Expand-Archive -LiteralPath Original/datasets/speechocean762/model-ready-official-test.zip -DestinationPath Original/datasets/gopt-features -Force
+```
+
+On Linux: `unzip -o Original/datasets/speechocean762/model-ready-official-test.zip -d Original/datasets/gopt-features`.
+
+Test ZIP SHA-256: `697cf3418c17c9c817bdf7c5ec227e47d2410f28bb2e96c1f5c12e7edefe6729`.
 
 ## Checkpoints and inference
 
