@@ -27,6 +27,7 @@ __pycache__/
 [Pp][Ll][Aa][Nn][Nn][Ii][Nn][Gg]*.md
 *[Pp]resentation*.pdf
 *[Ss]lides*.pdf
+!/PROJECT_PRESENTATION.pdf
 /Replication/inference-output/
 
 # Downloaded reference repositories stay local; pinned sources are indexed in Original/README.md.

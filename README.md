@@ -6,7 +6,7 @@
 
 Independent replication of **[Score-balanced Loss for Multi-aspect Pronunciation Assessment](https://www.isca-archive.org/interspeech_2023/do23b_interspeech.pdf)** (Do, Kim and Lee, Interspeech 2023), using **[GOPT](https://arxiv.org/abs/2205.03432)** (Gong et al., ICASSP 2022). Our extension smooths SB_num's training-frequency tables with a Gaussian kernel.
 
-**Evaluation shortcuts:** [slide-to-code table](#slide-to-code-quick-reference) · [detailed code lookup](CODE_MAP.md) · [project report](PROJECT_REPORT.md) · [replication results](Replication/reports/complete-replication-report.md) · [extension results](Extension/reports/gaussian-official-test-results.md).
+**Evaluation shortcuts:** [slide-to-code table](#slide-to-code-quick-reference) · [detailed code lookup](CODE_MAP.md) · [project report](PROJECT_REPORT.md) / [final presentation (PDF)](PROJECT_PRESENTATION.pdf) · [replication results](Replication/reports/complete-replication-report.md) · [extension results](Extension/reports/gaussian-official-test-results.md).
 
 ## Scope and organization
 
@@ -24,7 +24,7 @@ PROJECT_REPORT.md
 requirements.txt
 ```
 
-`Internal/`, planning copies, slide exports, original downloads and large run folders are ignored by Git. Public `checkpoints/` folders are included. Author code stays unchanged locally and is not imported by our implementation. [Original/README.md](Original/README.md) records upstream sources and revisions.
+`Internal/`, planning copies, working slide exports, original downloads and large run folders are ignored by Git. Public `checkpoints/` folders are included. Author code stays unchanged locally and is not imported by our implementation. [Original/README.md](Original/README.md) records upstream sources and revisions.
 
 ## Environment setup
 
